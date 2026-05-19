@@ -3,6 +3,7 @@ __pycache__/
 .venv/
 venv/
 build/
+_ghpages_deploy/
 .web-cache/
 *.egg-info/
 .DS_Store
